@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720" role="img" aria-labelledby="title desc">
+  <title id="title">CineSinal — recomendações que entendem o que você procura</title>
+  <desc id="desc">Banner escuro com a identidade visual CineSinal e uma representação da busca e dos carrosséis de títulos.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211117"/><stop offset=".48" stop-color="#111015"/><stop offset="1" stop-color="#090a0f"/></linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7a82"/><stop offset="1" stop-color="#d51f35"/></linearGradient>
+    <linearGradient id="card1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8e3d3f"/><stop offset="1" stop-color="#292138"/></linearGradient>
+    <linearGradient id="card2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d27748"/><stop offset="1" stop-color="#3e2535"/></linearGradient>
+    <linearGradient id="card3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4f617d"/><stop offset="1" stop-color="#161a2d"/></linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="50"/></filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#000" flood-opacity=".42"/></filter>
+  </defs>
+  <rect width="1600" height="720" rx="32" fill="url(#bg)"/>
+  <circle cx="1300" cy="120" r="180" fill="#db3446" opacity=".2" filter="url(#glow)"/>
+  <circle cx="670" cy="720" r="210" fill="#8e263b" opacity=".17" filter="url(#glow)"/>
+  <path d="M0 575C340 520 485 720 850 635s460-98 750-7v92H0z" fill="#c72c40" opacity=".08"/>
+  <g transform="translate(84 106)">
+    <text x="0" y="28" fill="#ff7a82" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="5">DESCUBERTA PERSONALIZADA</text>
+    <text x="-4" y="126" fill="#fff7f8" font-family="Arial,sans-serif" font-size="86" font-weight="800" letter-spacing="-5">Cine<tspan fill="#ff5968">Sinal</tspan></text>
+    <text x="0" y="194" fill="#f4edf0" font-family="Arial,sans-serif" font-size="34" font-weight="600">Sua próxima história começa</text>
+    <text x="0" y="240" fill="#ff7a82" font-family="Georgia,serif" font-size="42" font-style="italic">com o que você descreve.</text>
+    <text x="0" y="305" fill="#b8aeb5" font-family="Arial,sans-serif" font-size="21">Filmes · séries · animações</text>
+    <g transform="translate(0 355)">
+      <rect width="166" height="48" rx="24" fill="#241b22" stroke="#57404a"/><text x="83" y="31" text-anchor="middle" fill="#f5e7eb" font-family="Arial,sans-serif" font-size="17">Busca por descrição</text>
+      <rect x="178" width="130" height="48" rx="24" fill="#241b22" stroke="#57404a"/><text x="243" y="31" text-anchor="middle" fill="#f5e7eb" font-family="Arial,sans-serif" font-size="17">Preferências</text>
+      <rect x="320" width="152" height="48" rx="24" fill="#241b22" stroke="#57404a"/><text x="396" y="31" text-anchor="middle" fill="#f5e7eb" font-family="Arial,sans-serif" font-size="17">Em alta agora</text>
+    </g>
+    <rect y="457" width="478" height="4" rx="2" fill="url(#red)" opacity=".9"/>
+    <text x="0" y="498" fill="#8f858e" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">PYTHON · TMDB · OLLAMA OPCIONAL</text>
+  </g>
+  <g transform="translate(700 78)" filter="url(#shadow)">
+    <rect width="810" height="560" rx="30" fill="#17151a" stroke="#47333d" stroke-width="2"/>
+    <path d="M1 78h808" stroke="#342931" stroke-width="2"/>
+    <circle cx="34" cy="39" r="7" fill="#fb5b67"/><circle cx="58" cy="39" r="7" fill="#8f5660"/><circle cx="82" cy="39" r="7" fill="#543943"/>
+    <text x="116" y="45" fill="#f4ebee" font-family="Arial,sans-serif" font-size="18" font-weight="700">O que vamos assistir hoje?</text>
+    <rect x="38" y="108" width="734" height="112" rx="16" fill="#100f13" stroke="#d93649" stroke-width="2"/>
+    <text x="62" y="148" fill="#8c838b" font-family="Arial,sans-serif" font-size="15">DESCREVA O QUE VOCÊ PROCURA</text>
+    <text x="62" y="184" fill="#f4edf0" font-family="Arial,sans-serif" font-size="22">Ação e aventura com uma história envolvente…</text>
+    <rect x="614" y="132" width="132" height="54" rx="11" fill="url(#red)"/>
+    <text x="680" y="166" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700">Buscar ↗</text>
+    <text x="40" y="271" fill="#ff7a82" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">SUGESTÕES PARA VOCÊ</text>
+    <text x="40" y="310" fill="#fff7f8" font-family="Arial,sans-serif" font-size="27" font-weight="700">Uma seleção com a sua cara</text>
+    <g transform="translate(40 337)">
+      <rect width="220" height="180" rx="16" fill="url(#card1)"/><path d="M0 120c40-45 76-2 118-46s72-24 102-55v161H0z" fill="#16141d" opacity=".48"/><circle cx="170" cy="48" r="25" fill="#ffd38e" opacity=".42"/><text x="18" y="150" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700">Filmes</text>
+      <rect x="236" width="220" height="180" rx="16" fill="url(#card2)"/><path d="M236 125c44-38 71-26 106-59s75-5 114-47v161H236z" fill="#21151d" opacity=".5"/><circle cx="390" cy="45" r="24" fill="#ffe0a8" opacity=".5"/><text x="254" y="150" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700">Séries</text>
+      <rect x="472" width="220" height="180" rx="16" fill="url(#card3)"/><path d="M472 118c41-32 72-15 109-56s77-4 111-36v154H472z" fill="#10121c" opacity=".52"/><circle cx="632" cy="47" r="24" fill="#b9d4fa" opacity=".42"/><text x="490" y="150" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700">Animações</text>
+    </g>
+  </g>
+</svg>
+
