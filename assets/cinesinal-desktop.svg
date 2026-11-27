@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#25151b"/>
+      <stop offset="0.52" stop-color="#111218"/>
+      <stop offset="1" stop-color="#080a0f"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#22212a"/>
+      <stop offset="1" stop-color="#101116"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6873"/>
+      <stop offset="1" stop-color="#d51f35"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".5"/>
+    </filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="12" y="12" width="488" height="488" rx="112" fill="url(#background)"/>
+  <path d="M119 21h274" stroke="#fa3b4e" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+  <rect x="45" y="45" width="422" height="422" rx="88" fill="none" stroke="#ffffff" stroke-opacity=".075" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <rect x="64" y="137" width="286" height="222" rx="30" fill="url(#screen)" stroke="#f3e8eb" stroke-width="11"/>
+    <path d="M88 158h236" stroke="#fff" stroke-opacity=".09" stroke-width="4" stroke-linecap="round"/>
+    <path d="M192 359v31h31v-31" fill="#d8c8cd"/>
+    <path d="M151 397h114" stroke="#f3e8eb" stroke-width="12" stroke-linecap="round"/>
+    <path d="M192 205v87c0 7 7 11 13 8l72-43c6-4 6-12 0-16l-72-43c-6-4-13 0-13 7z" fill="url(#signal)"/>
+  </g>
+  <g fill="none" stroke="url(#signal)" stroke-linecap="round" filter="url(#glow)">
+    <path d="M370 216c25 22 25 58 0 80" stroke-width="12"/>
+    <path d="M397 188c42 38 42 98 0 136" stroke-width="11" opacity=".8"/>
+  </g>
+  <circle cx="362" cy="256" r="8" fill="#ff6873"/>
+</svg>
+

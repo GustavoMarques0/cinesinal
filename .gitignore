@@ -1,0 +1,24 @@
+# Credenciais e configuração local
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Testes, logs e arquivos temporários
+.pytest_cache/
+.coverage
+*.log
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Arte local não usada pelo app e não distribuída neste repositório
+/interestelar.jpg
+

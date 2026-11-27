@@ -1,0 +1,31 @@
+.carousel-list{display:grid;gap:14px;margin-top:0}
+.carousel-row{min-width:0}
+.carousel-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:7px}
+.carousel-head h3{margin:0;font:700 17px Manrope,sans-serif;letter-spacing:-.2px}
+.carousel-count{display:block;margin-top:4px;color:#93868c;font-size:10px}
+.carousel-controls{display:flex;gap:7px;flex:none}
+.carousel-controls button{display:grid;place-items:center;width:34px;height:34px;background:#211a1e;border:1px solid #49363d;border-radius:50%;color:#f4e8eb;font:500 25px/1 'DM Sans',sans-serif;cursor:pointer;transition:background .16s,border-color .16s,opacity .16s}
+.carousel-controls button:hover:not(:disabled){background:#492029;border-color:#ec4752}
+.carousel-controls button:disabled{opacity:.35;cursor:default}
+.carousel-track{display:flex;align-items:flex-start;gap:12px;min-width:0;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:4px 2px 8px}
+.carousel-track::-webkit-scrollbar{display:none}
+.carousel-track:focus-visible{outline:1px solid #a83a45;outline-offset:3px;border-radius:8px}
+.carousel-track>.card{flex:0 0 calc((100% - 36px)/4);width:auto;min-width:205px;max-width:270px;scroll-snap-align:start}
+@media(max-width:900px){.carousel-track>.card{flex-basis:calc((100% - 24px)/3);min-width:200px}}
+@media(max-width:600px){.carousel-list{gap:12px}.carousel-head h3{font-size:15px}.carousel-track{gap:10px}.carousel-track>.card{flex-basis:78%;min-width:0;max-width:270px}.carousel-track .poster{height:190px}.carousel-controls button{width:31px;height:31px;font-size:22px}}
+
+/* Sinopses longas não devem aumentar a altura de um carrossel inteiro. */
+.synopsis{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+.synopsis.expanded{display:block;-webkit-line-clamp:unset;overflow:visible}
+.synopsis-toggle{display:block;margin-top:4px;padding:0;background:none;border:0;color:#f06b72;font:600 10px 'DM Sans',sans-serif;cursor:pointer}
+.synopsis-toggle:hover{text-decoration:underline}
+
+
+.trend-area{margin-top:30px}
+.trend-heading{margin-bottom:13px}
+.trend-heading .eyebrow{margin-bottom:6px}
+.trend-heading h2{font:700 22px Manrope,sans-serif;letter-spacing:-.4px;margin:0}
+.trend-source{color:#93868c;font-size:10px;margin:6px 0 0}
+.audience-single{grid-template-columns:minmax(0,520px);margin-top:24px}
+@media(max-width:560px){.trend-area{margin-top:24px}.trend-heading h2{font-size:18px}}
+

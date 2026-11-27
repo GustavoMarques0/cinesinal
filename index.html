@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100e11"><title>CineSinal — descoberta de filmes e séries</title>
+  <link rel="icon" href="data:,"><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top"><div class="top-inner">
+  <a class="brand" href="#descobrir" aria-label="CineSinal, início"><i aria-hidden="true"><b></b><b></b><b></b></i>Cine<span>Sinal</span></a>
+  <nav aria-label="Navegação principal"><a href="#descobrir">Descobrir</a><a href="#radar">Em alta</a><a href="#lista">Minha lista <span id="nav-count">0</span></a></nav>
+</div></header>
+<main>
+<section id="descobrir" class="view">
+  <div class="cover"><div class="cover-inner">
+    <div class="intro"><h1>O que vamos<br><em>assistir hoje?</em></h1>
+    <form id="form"><label for="description">Descreva o que você procura</label>
+      <div class="search-line"><textarea id="description" rows="2" placeholder="Um filme de ação e aventura, com uma viagem inesperada…" maxlength="2600"></textarea><button class="primary" type="submit">Buscar <span aria-hidden="true">↗</span></button></div>
+      <div class="quick"><button type="button" data-prompt="Quero filmes com Ryan Gosling">Com Ryan Gosling</button><button type="button" data-prompt="Quero um mistério com reviravoltas">Com reviravolta</button><button type="button" data-prompt="Quero uma aventura no espaço">Aventura espacial</button></div>
+      <details id="filters"><summary>Filtros de busca <span id="filter-count"></span></summary>
+        <fieldset><legend>Gêneros</legend><div id="genres" class="chips"></div></fieldset>
+        <div class="filter-grid"><label>Formato<select id="type"><option>Todos</option><option>Filme</option><option>Série</option></select></label><label>Ano<select id="year"><option>Qualquer</option></select></label><label>País de origem<select id="country"><option value="">Qualquer país</option></select></label></div>
+        <div class="filter-foot"><label><input id="remember" type="checkbox" checked> Lembrar buscas</label><button type="button" id="forget" class="link">Apagar preferências</button></div>
+      </details><div id="search-note" role="status"></div>
+    </form></div>
+    <button id="spotlight" class="spotlight" type="button" hidden><small></small><strong></strong><span></span></button>
+  </div></div>
+  <div class="content">
+    <details id="history" hidden><summary>Buscas recentes</summary><div class="chips" id="history-items"></div></details>
+    <div class="section-head"><div><small class="kicker" id="results-label">EXPLORAR O CATÁLOGO</small><h2 id="results-title">Na sua próxima sessão</h2><p id="results-note" role="status"></p></div>
+      <label class="sort">Ordenar por<select id="order"><option value="balanced">Recentes + melhor nota</option><option value="trending">Popularidade atual</option><option value="original">Ordem sugerida</option><option value="rating">Melhor nota</option><option value="recent">Mais recentes</option></select></label></div>
+    <div class="tools"><label><input id="hide-watched" type="checkbox"> Ocultar assistidos</label><button class="link" type="button" id="reset-search" hidden>Limpar busca</button></div>
+    <section id="personal" hidden></section>
+    <div id="results"></div><button class="secondary more" id="more" hidden>Carregar mais títulos</button>
+  </div>
+</section>
+<section id="radar" class="view content subpage" hidden>
+  <small class="kicker">SINAIS DO CATÁLOGO</small><h1>Em alta<span>.</span></h1><p id="trend-source"></p><div id="trends"></div>
+  <div class="section-head"><h2>O público em números</h2></div><div id="metrics"></div><section class="chart"><h3>Gêneros com mais votos</h3><div id="bars"></div></section>
+</section>
+<section id="lista" class="view content subpage" hidden>
+  <small class="kicker">SUA BIBLIOTECA</small><h1>Minha lista<span>.</span></h1>
+  <div class="library-tabs chips" aria-label="Coleções"><button data-shelf="saved" aria-pressed="true">Quero assistir</button><button data-shelf="watched" aria-pressed="false">Já assisti</button></div>
+  <p id="library-note"></p><div id="library"></div>
+</section>
+</main>
+<footer><b>CineSinal</b><span id="source">Carregando catálogo…</span><span>Projeto independente · <a class="tmdb-logo-link" href="https://www.themoviedb.org/" target="_blank" rel="noreferrer"><img class="tmdb-logo" src="https://www.themoviedb.org/assets/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg" alt="The Movie Database"></a> · <a href="https://www.justwatch.com/br" target="_blank" rel="noreferrer">JustWatch</a></span>
+<small>This product uses the TMDB API but is not endorsed or certified by TMDB.</small></footer>
+<dialog id="detail" aria-labelledby="detail-title"><button id="close" autofocus aria-label="Fechar ficha">×</button><div id="detail-body"></div></dialog>
+<div class="toast" role="status" id="toast"></div>
+<script src="/app.js" defer></script></body></html>
+
